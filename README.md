@@ -1,4 +1,18 @@
-i'm keerthana
+Hey there!
+
+i'm keerthana,a Full Stack Developer in Hyderabad.
+
+Beginner software engineer passionate about learning new technologies.
+
+Interested in web development and problem solving.
+
+Working with HTML, CSS, JavaScript, Java and Javascript
+
+Building small projects to improve coding skills.
+
+Learning every day and growing as a developer.
+
+Focused on writing clean and simple code.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/keerthanakondaparthi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:keerthanakondaparthi@gmail.com) 
 
